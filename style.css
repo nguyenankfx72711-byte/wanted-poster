@@ -1,0 +1,43 @@
+h1 {
+  color: red;
+}
+h1 {
+  font-size: 7em;
+}
+h2 {
+  /* Change the number to change the size of the header text. */
+  font-size: 3em;
+}
+h3 {
+  font-size: 1.5em;
+}
+li {
+  font-size: 1.5em;
+}
+
+.container {
+  /* text-align: center;
+  border: 10px solid black;
+  width: 600px;
+  margin: auto;
+  padding: 20px; */
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+  transition: all 1s ease-in-out, box-shadow 1ms;
+  box-sizing: border-box;
+  transition-duration: 0.125s;
+  font-size: 14px;
+  line-height: 1.42857143;
+  color: #333;
+  font-family: "Holtwood One SC";
+  text-align: center;
+  width: 700px;
+  border: solid;
+  border-width: 124px 76px 64px 40px;
+  padding: 16px 32px;
+  background-color: #ccc;
+  border-image: url(https://codecombat.com/images/level/code_editor_background_border.png) 124 76 64
+    40 fill round;
+  margin: 0 auto;
+  margin-bottom: 50px;
+}
